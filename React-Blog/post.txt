@@ -1,6 +1,6 @@
 Title: react-blog
 
-Summary: https://github.com/M2N76/react-blog/
+Source: https://github.com/M2N76/react-blog/
 Live: https://react-blog-ten-xi.vercel.app/
 
 Content:
