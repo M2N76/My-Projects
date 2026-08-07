@@ -1,0 +1,9 @@
+Title: In Time
+
+Source: https://github.com/m2ndev/In-Time
+Live: https://in-time-zeta.vercel.app/en
+
+Content:
+The In Time / Cyberpunk Time Ledger project is inspired by the dystopian world of the film In Time, where time serves as the ultimate currency and human life is measured in remaining seconds. This tool recontextualizes personal finance by translating monetary expenses into "time spent," reminding us that money is not an abstract figure but a finite portion of our energy, effort, and life.
+
+By calculating exactly how much of your monthly working hours each purchase consumes, the ledger strips away the facade of currency to reveal the true cost of our spending, encouraging more conscious, deliberate choices in an increasingly fast-paced digital economy.
